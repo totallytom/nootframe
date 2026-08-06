@@ -16,7 +16,11 @@ expo-env.d.ts
 *.p8
 *.p12
 *.key
+*.keystore
 *.mobileprovision
+
+# Signing credentials (keystore + password README)
+credentials/
 
 # Metro
 .metro-health-check*
@@ -39,3 +43,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+#claude
+.claude/
